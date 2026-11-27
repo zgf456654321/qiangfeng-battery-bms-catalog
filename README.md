@@ -18,9 +18,11 @@ This catalogue links to existing product photographs and project information. It
 
 Choose a product, tell us the quantity and destination, and we will confirm the selected configuration, quotation and delivery arrangements. Battery kits are third-party compatible accessories.
 
-### 最新供货观察 · 2026-10-27
+### 最新供货观察
 
-[**株洲规划135个北斗应用场景，强风对接无人机电池供货**](updates/2026-10-27-uav-battery-supply.md) — 结合独立新闻来源，查看两张公司产品资料、4S/6S/7S选型、自研BMS和PACK定制，以及电话、微信、邮箱。
+**2026-11-27** · [电摩锂电池、BMS 与民用测绘无人机电池采购：三个交接场景](updates/2026-11-27-battery-pack-bms-procurement-handoff.md) — 样车转小批、偶发故障与测绘附件换型的三份交接清单。
+
+**2026-10-27** · [**株洲规划135个北斗应用场景，强风对接无人机电池供货**](updates/2026-10-27-uav-battery-supply.md) — 结合独立新闻来源，查看两张公司产品资料、4S/6S/7S选型、自研BMS和PACK定制，以及电话、微信、邮箱。
 
 ## 4S / 6S / 7S无人机电池：自研BMS与PACK定制
 
