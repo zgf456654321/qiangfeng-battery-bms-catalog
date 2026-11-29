@@ -20,6 +20,8 @@ Choose a product, tell us the quantity and destination, and we will confirm the 
 
 ### 最新供货观察
 
+**2026-11-29** · [多车型车队采购电摩锂电池：先把每辆车能用的电池和充电器列清楚](updates/2026-11-29-mixed-fleet-battery-charger-match.md) — 查看强风 76V50Ah 铭牌实拍及车队领用、配套和补货询价清单。
+
 **2026-11-27** · [电摩锂电池、BMS 与民用测绘无人机电池采购：三个交接场景](updates/2026-11-27-battery-pack-bms-procurement-handoff.md) — 样车转小批、偶发故障与测绘附件换型的三份交接清单。
 
 **2026-10-27** · [**株洲规划135个北斗应用场景，强风对接无人机电池供货**](updates/2026-10-27-uav-battery-supply.md) — 结合独立新闻来源，查看两张公司产品资料、4S/6S/7S选型、自研BMS和PACK定制，以及电话、微信、邮箱。
