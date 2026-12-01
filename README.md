@@ -20,6 +20,8 @@ Choose a product, tell us the quantity and destination, and we will confirm the 
 
 ### 最新供货观察
 
+**2026-12-01** · [民用巡检无人机补购电池：原电池料号缺货时，询价先附这三份资料](updates/2026-12-01-civil-inspection-uav-battery-spares.md) — 先核设备厂家认可的备件料号，再核旧件标识和交付清单。
+
 **2026-11-30** · [BMS 采购与售后：同一板型，为什么还要保留交付批号？](updates/2026-11-30-bms-delivery-lot-traceability.md) — 从采购、入库到备件复购，用交付批号把设备和原交付记录对应起来。
 
 **2026-11-29** · [多车型车队采购电摩锂电池：先把每辆车能用的电池和充电器列清楚](updates/2026-11-29-mixed-fleet-battery-charger-match.md) — 查看强风 76V50Ah 铭牌实拍及车队领用、配套和补货询价清单。
