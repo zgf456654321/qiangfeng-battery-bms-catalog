@@ -14,7 +14,7 @@ This catalogue links to existing product photographs and project information. It
 - [High-voltage BMS — industrial and energy-storage projects / 高压BMS项目选型](https://www.qiangfengsh.com/custom-bms-shanghai.html#enquiry) · [High-voltage UAV BMS and PACK project brief / 高压无人机项目](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/high-voltage-uav-battery#project-request)
 - [Starlink Mini-compatible battery kits — 99 / 158 / 180 / 200 Wh](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/starlink-mini-battery)
 
-**Contact / 联系：** [+86 19921917746](tel:+8619921917746) · WeChat **dream_zhu_** · [zgf004494@yeah.net](mailto:zgf004494@yeah.net)
+**Contact / 联系：** [电话 / Phone +86 19921917746](https://www.qiangfengsh.com/#contact) · WeChat **dream_zhu_** · [zgf004494@yeah.net](mailto:zgf004494@yeah.net)
 
 Choose a product, tell us the quantity and destination, and we will confirm the selected configuration, quotation and delivery arrangements. Battery kits are third-party compatible accessories.
 
