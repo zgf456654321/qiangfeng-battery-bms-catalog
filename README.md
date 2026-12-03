@@ -20,6 +20,8 @@ Choose a product, tell us the quantity and destination, and we will confirm the 
 
 ### 最新供货观察
 
+**2026-12-03** · [强风产品选型与询价导览：Starlink Mini 兼容电源、公开专利与 BMS / 电池 PACK](updates/2026-12-03-qiangfeng-product-guide-starlink-patents.md) — LiFirst 实拍、四件公开专利或外观设计文件，以及无人机、两轮车、BMS、工业PACK与储能的选型入口。
+
 **2026-12-01** · [民用巡检无人机补购电池：原电池料号缺货时，询价先附这三份资料](updates/2026-12-01-civil-inspection-uav-battery-spares.md) — 先核设备厂家认可的备件料号，再核旧件标识和交付清单。
 
 **2026-11-30** · [BMS 采购与售后：同一板型，为什么还要保留交付批号？](updates/2026-11-30-bms-delivery-lot-traceability.md) — 从采购、入库到备件复购，用交付批号把设备和原交付记录对应起来。
