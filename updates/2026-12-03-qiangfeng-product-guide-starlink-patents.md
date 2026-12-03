@@ -29,7 +29,9 @@ LiFirst 是强风自有品牌，独立提供 Starlink Mini 第三方兼容电源
 | --- | --- |
 | 电摩、电动自行车和三轮车 | 锂电池 PACK、BMS 板卡与整车配套。页面可核两款铭牌实拍并发送中文项目需求。[两轮及三轮车电池 / BMS](../two-wheeler-bms-enquiry.md) |
 | 民用无人机 | 4S / 6S / 7S 电池包项目，按用途对接简易保护板、自研 BMS 或整包。LYF6S20A 为 6 串 BMS 板组。[无人机电池与板组实拍](https://www.qiangfengsh.com/drone-bms.html) |
-| 通用与专用 BMS | 5–32 串、8 串驻车电源、2–4 串电量计、通信与软硬件配套，按板型和接口评估。[BMS 板卡与原板图片](https://www.qiangfengsh.com/product.html#verified-board-supply) · [CAN 通信项目](https://www.qiangfengsh.com/can-bms.html) |
+| 通用与专用 BMS | 5–32 串、2–4 串电量计、通信与软硬件配套，按板型和接口评估。[BMS 板卡与原板图片](https://www.qiangfengsh.com/product.html#verified-board-supply) · [CAN 通信项目](https://www.qiangfengsh.com/can-bms.html) |
+| 8 串驻车电源 BMS | 8SBMS V2.1 板型用于驻车空调等车载负载的项目选型，请提供负载及所需线束。[驻车电源 BMS 询价](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/8s-parking-bms#enquiry) |
+| USB / 蓝牙通信配套工具 | 强风 2024 年项目资料中的透传工具。询价请说明主机系统及版本、目标设备和接口，按所选设备确认驱动及附件。[通信工具配套询价](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/usb-bluetooth-tool#enquiry) |
 | AGV、机器人与其他设备电池 | 按设备工况对接电池包、充电配套、安装与通信。其他数码、动力、特种电池按实际项目沟通。[AGV 与机器人电池](https://www.qiangfengsh.com/agv-robot-battery-pack.html) · [锂电池包定制](https://www.qiangfengsh.com/battery-pack-custom.html) |
 | 高压 PACK、储能与 EMS | 高压 BMS 主控、采集与总控，涉及 PDU、线束、系统联调时分别定义交付范围。[高压 BMS / PACK / EMS 项目](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/high-voltage-bms-ems) |
 | 工业车辆电动化 | 设备方可按车型与项目工况洽询动力配套。[工业矿卡电动化项目](https://www.qiangfengsh.com/mining.html) |
