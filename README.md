@@ -258,9 +258,11 @@ These are third-party compatible accessories, not official Starlink or SpaceX pr
 
 ### Design reference / 外观设计资料
 
-The Chinese design application **202530369177.8**, filed on **25 June 2025**, names Qiangfeng New Energy Technology (Shanghai) Co., Ltd. The design title is **迷你供电电池（星链带底座功能的）**. [Published reference CN309883941S on Google Patents](https://patents.google.com/patent/CN309883941S/zh).
+- **China:** [CN309883941S](https://patents.google.com/patent/CN309883941S/zh), a design publication dated 31 March 2026, identifies Qiangfeng New Energy Technology (Shanghai) Co., Ltd. and application 202530369177.8.
+- **United States:** [USD1140843S1, Lithium ion battery](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D1140843), issued 11 August 2026, identifies the Shanghai company and claims priority from that Chinese application.
+- **European Union:** [015111495-0001, Electric batteries](https://patents.google.com/patent/EM151114950001S/en), published 11 August 2025, lists Qiangfeng New Energy Technology Co., LTD and the same Chinese priority application.
 
-This reference concerns appearance; confirm the actual enclosure revision and kit before quoting. Battery safety documentation, transport acceptance and marketplace permission are separate checks.
+These design references concern appearance; confirm the actual enclosure revision and kit before quoting. Battery safety documentation, transport acceptance and marketplace permission are separate checks.
 
 ### Published technical reference / 公开技术文献
 
