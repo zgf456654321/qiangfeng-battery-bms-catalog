@@ -19,7 +19,7 @@ The visible nameplate belongs to the photographed pack, not to every product in 
 
 这批照片为强风两／三轮车电池原始实拍，仅在照片外增加英文说明。可沟通整包供货、自研BMS和PACK定制，按用途、预算与数量选型；具体型号、电芯、保护参数、接插件、充电器及交期在报价中确认。
 
-[**View product photographs and supply options / 查看产品实拍与供货范围**](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/two-wheeler-bms)
+[**View product photographs and supply options / 查看产品实拍与供货范围**](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/two-wheeler-bms) · [中文询价 / 发送项目需求](#两轮车电池厂家pack组装企业怎么对接)
 
 Building an e-bike or e-scooter battery pack? Talk to Qiangfeng about BMS boards, firmware integration and complete PACK development. We work with pack builders and equipment teams to match the board, protection functions, communication and assembly scope to the application and target cost.
 
@@ -150,7 +150,7 @@ Prices are available on request. We confirm model-specific specifications and co
 - **整包开发或配套**：说明需要电芯、BMS、壳体、线束还是完整PACK，先确定合作范围。
 - **先沟通、再报价**：初次联系不用填完整技术问卷，详细参数随选型逐步核对。
 
-[**邮件发送两轮车BMS / PACK需求**](mailto:zgf004494@yeah.net?subject=Two-wheeler%20BMS%20supplier%20enquiry&body=Application%20%2F%20vehicle%20type%3A%0AWhat%20we%20need%20help%20with%3A%0AQuantity%20(if%20known)%3A%0ACountry%20%2F%20city%3A%0AReply%20contact%3A%0A%0ASource%20page%3A%20https%3A%2F%2Fgithub.com%2Fzgf456654321%2Fqiangfeng-battery-bms-catalog%2Fblob%2Fmain%2Ftwo-wheeler-bms-enquiry.md)  
+[**邮件发送两轮车BMS / PACK需求**](mailto:zgf004494@yeah.net?subject=%E5%BC%BA%E9%A3%8E%E4%B8%A4%E8%BD%AE%E8%BD%A6%E9%94%82%E7%94%B5%E6%B1%A0%20%2F%20BMS%20%E9%A1%B9%E7%9B%AE%E8%AF%A2%E4%BB%B7&body=%E8%BD%A6%E5%9E%8B%E6%88%96%E7%94%A8%E9%80%94%EF%BC%9A%0D%0A%E9%9C%80%E6%B1%82%EF%BC%88%E6%9D%BF%E5%8D%A1%20%2F%20%E7%94%B5%E6%B1%A0%E6%95%B4%E5%8C%85%20%2F%20%E5%8D%8F%E5%8A%A9%E9%80%89%E5%9E%8B%EF%BC%89%EF%BC%9A%0D%0A%E5%B7%B2%E7%9F%A5%E9%93%AD%E7%89%8C%E5%8F%82%E6%95%B0%EF%BC%88%E9%80%89%E5%A1%AB%EF%BC%9B%E6%9C%AA%E7%A1%AE%E5%AE%9A%E5%8F%AF%E5%86%99%E5%BE%85%E9%80%89%E5%9E%8B%EF%BC%89%EF%BC%9A%0D%0A%E9%A2%84%E8%AE%A1%E6%95%B0%E9%87%8F%E5%8F%8A%E6%94%B6%E8%B4%A7%E5%9C%B0%EF%BC%9A%0D%0A%E5%9B%9E%E5%A4%8D%E6%96%B9%E5%BC%8F%EF%BC%88%E9%80%89%E5%A1%AB%EF%BC%89%EF%BC%9A%0D%0A%0D%0A%E6%9D%A5%E6%BA%90%E9%A1%B5%E9%9D%A2%EF%BC%9Ahttps%3A%2F%2Fgithub.com%2Fzgf456654321%2Fqiangfeng-battery-bms-catalog%2Fblob%2Fmain%2Ftwo-wheeler-bms-enquiry.md)  
 电话：19921917746 · 微信：dream_zhu_
 
 也可直接联系：邮箱 **zgf004494@yeah.net**，电话 **19921917746**，微信 **dream_zhu_**。
