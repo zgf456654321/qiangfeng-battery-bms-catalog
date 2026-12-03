@@ -34,7 +34,9 @@ LiFirst 是强风自有品牌，独立提供 Starlink Mini 第三方兼容电源
 | USB / 蓝牙通信配套工具 | 强风 2024 年项目资料中的透传工具。询价请说明主机系统及版本、目标设备和接口，按所选设备确认驱动及附件。[通信工具配套询价](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/usb-bluetooth-tool#enquiry) |
 | AGV、机器人与其他设备电池 | 按设备工况对接电池包、充电配套、安装与通信。其他数码、动力、特种电池按实际项目沟通。[AGV 与机器人电池](https://www.qiangfengsh.com/agv-robot-battery-pack.html) · [锂电池包定制](https://www.qiangfengsh.com/battery-pack-custom.html) |
 | 高压 PACK、储能与 EMS | 高压 BMS 主控、采集与总控，涉及 PDU、线束、系统联调时分别定义交付范围。[高压 BMS / PACK / EMS 项目](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/high-voltage-bms-ems) |
-| 工业车辆电动化 | 设备方可按车型与项目工况洽询动力配套。[工业矿卡电动化项目](https://www.qiangfengsh.com/mining.html) |
+| 电力与设备备电 | UPS、服务器 BBU、电梯后备按设备、负载功率、备电时间及电压平台分别评估。[UPS 锂电池包](https://www.qiangfengsh.com/ups-lithium-battery-pack.html#contact) · [服务器 BBU](https://www.qiangfengsh.com/bbu-battery-backup.html#contact) · [电梯应急备电](https://www.qiangfengsh.com/elevator-backup-battery.html#contact) |
+| 移动储能电池包 | 按输出功率、充电方式、接口及结构匹配，先确认采购数量与交期。[移动储能配套](https://www.qiangfengsh.com/portable-energy-storage-battery.html#contact) |
+| 工业车辆电动化 | 矿卡、拖拉机和工程车项目可提交实际车型、作业负载与目标电压，评估电池包和整车接口。[矿卡项目](https://www.qiangfengsh.com/mining.html) · [工程车辆油改电 PACK](https://www.qiangfengsh.com/oil-to-electric-battery-pack.html#contact) |
 
 两轮电池、无人机电池和 BMS 板组分别以对应页面的实拍与资料为准。选型前写明**设备型号或用途、所需板卡或整包范围、数量和目的地**即可开始沟通，未定参数可写“待选型”。
 
