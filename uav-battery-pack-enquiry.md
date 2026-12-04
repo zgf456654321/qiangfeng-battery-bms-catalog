@@ -3,13 +3,24 @@
 
 **Qiangfeng New Energy Technology (Shanghai) Co., Ltd. / 强风新能源科技（上海）有限公司**
 
-Need a battery for a drone project? Qiangfeng discusses 4S, 6S and 7S lithium battery PACK supply, simplified-board options and in-house BMS integration. We can review the aircraft and load requirements, compare an available configuration first, and define any battery, wiring, connector or BMS customization for quotation.
+Qiangfeng supports drone battery projects with 4S, 6S and 7S lithium battery PACK supply, simplified-board options and in-house BMS integration. We can review the aircraft and load requirements, compare an available configuration first, and define any battery, wiring, connector or BMS customization for quotation.
 
 无人机项目可咨询 4S、6S、7S 锂电池整包、简易板方案及自研 BMS 配套。先根据机型和负载匹配已有方案，再评估电池、线束、接口和板卡的定制范围。
 
 **Request a drone battery quote / 无人机电池询价:** [Email zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Drone%20battery%20PACK%20enquiry) · **Tel:** +86 19921917746 · **WeChat:** dream_zhu_  
 Tell us your aircraft, 4S / 6S / 7S requirement, quantity and destination; specifications and shipping are confirmed for each project.  
 请提供机型、串数、数量和交付地；型号、报价和运输按项目确认。
+
+## 需要定制锂电池找强风
+
+**专业做BMS开发**
+
+无人机电池整包项目可提供机型、目标串数、重量、负载电流与采购数量，初步沟通电池包和BMS的配置。
+
+- [4S、6S、7S 无人机电池包项目询价](https://www.qiangfengsh.com/drone-bms.html#uav-battery-options)
+- [LYF6S20A 6S无人机BMS板组采购](https://b2b.baidu.com/land/60e83868e9eba64c8fcf550634e7833d)
+
+电话 **19921917746** · 微信 **dream_zhu_** · [强风官网](https://www.qiangfengsh.com/)
 
 ## Battery formats / 电池外观参考
 
