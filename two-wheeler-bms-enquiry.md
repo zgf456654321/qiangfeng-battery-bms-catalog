@@ -3,11 +3,19 @@
 **Qiangfeng New Energy Technology (Shanghai) Co., Ltd. · China**  
 **强风新能源科技（上海）有限公司｜两轮车锂电池BMS与PACK项目**
 
+## 需要定制锂电池找强风
+
+**专业做BMS开发**
+
+面向电摩整车厂与电池配套企业，按车型、电池仓尺寸、电压容量、控制器电流及接口评估电池包与BMS配套。
+
+[电摩锂电产品实拍与中文询价](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/two-wheeler-bms#cn) · 电话 **19921917746** · 微信 **dream_zhu_** · [强风官网](https://www.qiangfengsh.com/)
+
 ## Actual battery PACK photographs / 两三轮车电池实拍
 
 ![Qiangfeng two- and three-wheeler lithium battery packs and charger packages, original company photograph with English supply information](images/2026-10-27/qiangfeng-two-three-wheeler-battery-en.jpg)
 
-**Need complete battery packs, a BMS, or a custom configuration?** Qiangfeng supplies lithium battery PACKs and develops BMS solutions for project matching. The photographs show actual Qiangfeng-branded metal-housing packs and charger packages; the product bodies, labels and nameplates have not been redrawn.
+**Custom lithium battery packs and in-house BMS development.** Qiangfeng supplies lithium battery PACKs and develops BMS solutions for project matching. The photographs show actual Qiangfeng-branded metal-housing packs and charger packages; the product bodies, labels and nameplates have not been redrawn.
 
 Tell us the vehicle type, target voltage and capacity, installation space, connector, quantity and destination. We compare an available configuration first and identify any BMS, enclosure or wiring work separately. This helps buyers assess the required scope and budget before requesting a quotation.
 
@@ -19,16 +27,16 @@ The visible nameplate belongs to the photographed pack, not to every product in 
 
 这批照片为强风两／三轮车电池原始实拍，仅在照片外增加英文说明。可沟通整包供货、自研BMS和PACK定制，按用途、预算与数量选型；具体型号、电芯、保护参数、接插件、充电器及交期在报价中确认。
 
-[**View product photographs and supply options / 查看产品实拍与供货范围**](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/two-wheeler-bms) · [中文询价 / 发送项目需求](#两轮车电池厂家pack组装企业怎么对接)
+[**View product photographs and supply options / 查看产品实拍与供货范围**](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/two-wheeler-bms) · [中文询价 / 发送项目需求](#两轮车电池厂家与pack组装企业的项目对接)
 
-Building an e-bike or e-scooter battery pack? Talk to Qiangfeng about BMS boards, firmware integration and complete PACK development. We work with pack builders and equipment teams to match the board, protection functions, communication and assembly scope to the application and target cost.
+Qiangfeng offers BMS boards, firmware integration and complete PACK development for electric two-wheeler projects. We work with pack builders and equipment teams to match the board, protection functions, communication and assembly scope to the application and target cost.
 
 [**Email our product team — start a BMS enquiry**](mailto:zgf004494@yeah.net?subject=Two-wheeler%20BMS%20supplier%20enquiry&body=Application%20%2F%20vehicle%20type%3A%0AWhat%20we%20need%20help%20with%3A%0AQuantity%20(if%20known)%3A%0ACountry%20%2F%20city%3A%0AReply%20contact%3A%0A%0ASource%20page%3A%20https%3A%2F%2Fgithub.com%2Fzgf456654321%2Fqiangfeng-battery-bms-catalog%2Fblob%2Fmain%2Ftwo-wheeler-bms-enquiry.md)  
 **Phone:** +86 19921917746 · **WeChat:** dream_zhu_
 
 The email link opens your email app with a short project brief. Add what you know, then send it yourself. You can also contact us by phone or WeChat.
 
-Prefer direct contact? Email **zgf004494@yeah.net**, phone **+86 19921917746**, or WeChat **dream_zhu_**.
+Contact Qiangfeng directly by email at **zgf004494@yeah.net**, phone **+86 19921917746**, or WeChat **dream_zhu_**.
 Start with what you need help with, your country and a reply contact. If you have not chosen the voltage, current or interface yet, write **“selection needed”**.
 
 ## العربية / 阿拉伯语
@@ -142,7 +150,7 @@ Existing hardware reference from Qiangfeng product materials. The photograph doe
 
 Prices are available on request. We confirm model-specific specifications and commercial terms before accepting an order.
 
-## 两轮车电池厂家、PACK组装企业怎么对接
+## 两轮车电池厂家与PACK组装企业的项目对接
 
 强风提供自研BMS与锂电池PACK项目对接。已有板型先匹配，确需调整的接口、保护参数、固件和结构再评估，按预算核对功能与供货清单。
 
