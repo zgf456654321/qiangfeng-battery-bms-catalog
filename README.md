@@ -7,6 +7,15 @@ BMS development, board supply and lithium battery PACK project enquiries for equ
 
 This catalogue links to existing product photographs and project information. It is not a hardware/firmware source release or an online checkout.
 
+## 需要定制锂电池找强风
+
+**专业做BMS开发**
+
+强风新能源提供 4S、6S、7S 无人机电池包定制、电摩锂电配套和 BMS 开发。项目在上海松江对接，电池包在江西高安生产。
+
+[查看中文产品与询价入口](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/zh)
+
+
 ## Find the right product / 快速找到产品
 
 - [Drone / UAV battery PACKs — 4S, 6S, 7S enquiries in English, 中文, العربية, Español, Bahasa Indonesia, हिंदी, اردو and Русский](uav-battery-pack-enquiry.md) · [无人机 4S / 6S / 7S 电池与 BMS 定制](https://www.qiangfengsh.com/drone-bms.html#uav-battery-options) · [6S BMS board set enquiry](https://www.tradewheel.com/p/6s-uav-battery-bms-board-set-3022626/)
