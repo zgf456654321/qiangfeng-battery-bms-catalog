@@ -29,6 +29,8 @@ Choose a product, tell us the quantity and destination, and we will confirm the 
 
 ### 最新供货观察
 
+**2026-12-07** · [民用无人机电池定制，峰值电流要报多长？从一段作业日志开始](updates/2026-12-07-civil-uav-battery-load-profile.md) — 把持续电流、峰值时长和带载条件放进同一张询价表，配无人机电池实拍。
+
 **2026-12-06** · [电摩换锂电池后，能量回收还能用吗？采购先核对这三项](updates/2026-12-06-electric-motorcycle-battery-regeneration-compatibility.md) — 对照控制器回充条件和 PACK/BMS 接收范围，附实拍与联合验收清单。
 
 **2026-12-03** · [强风产品选型与询价导览：Starlink Mini 兼容电源、公开专利与 BMS / 电池 PACK](updates/2026-12-03-qiangfeng-product-guide-starlink-patents.md) — LiFirst 实拍、四件公开专利或外观设计文件，以及无人机、两轮车、BMS、工业PACK与储能的选型入口。
