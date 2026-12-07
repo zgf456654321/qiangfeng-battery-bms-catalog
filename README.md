@@ -13,7 +13,7 @@ This catalogue links to existing product photographs and project information. It
 
 强风新能源提供 4S、6S、7S 无人机电池包定制、电摩锂电配套和 BMS 开发。项目在上海松江对接，电池包在江西高安生产。
 
-[查看中文产品与询价入口](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/zh)
+[查看中文产品与询价入口](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/zh) · [填写无人机电池整包需求](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/battery-bms-rfq?source=uav-pack) · [填写电摩锂电配套需求](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/battery-bms-rfq?source=two-wheeler)
 
 
 ## Find the right product / 快速找到产品
