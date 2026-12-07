@@ -17,6 +17,8 @@ Tell us your aircraft, 4S / 6S / 7S requirement, quantity and destination; speci
 
 无人机电池整包项目可提供机型、目标串数、重量、负载电流与采购数量，初步沟通电池包和BMS的配置。
 
+- [填写无人机电池整包定制需求 / Open the UAV battery PACK enquiry checklist](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/battery-bms-rfq?source=uav-pack)
+
 - [4S、6S、7S 无人机电池包项目询价](https://www.qiangfengsh.com/drone-bms.html#uav-battery-options)
 - [百度爱采购无人机整包定制商品](https://b2b.baidu.com/land/6d32dd2a85d171b420784d4f5d595d8a)
 - [LYF6S20A 6S无人机BMS板组采购](https://b2b.baidu.com/land/60e83868e9eba64c8fcf550634e7833d)
