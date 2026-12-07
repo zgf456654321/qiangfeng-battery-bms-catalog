@@ -11,6 +11,8 @@
 
 [电摩锂电产品实拍与中文询价](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/two-wheeler-bms#cn) · 电话 **19921917746** · 微信 **dream_zhu_** · [强风官网](https://www.qiangfengsh.com/)
 
+[填写电摩锂电配套需求 / Open the electric motorcycle battery enquiry checklist](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/battery-bms-rfq?source=two-wheeler)
+
 ## Actual battery PACK photographs / 两三轮车电池实拍
 
 ![Qiangfeng two- and three-wheeler lithium battery packs and charger packages, original company photograph with English supply information](images/2026-10-27/qiangfeng-two-three-wheeler-battery-en.jpg)
