@@ -29,7 +29,7 @@ Choose a product, tell us the quantity and destination, and we will confirm the 
 
 ### 最新供货观察
 
-**2026-12-08** · [BMS 备件采购，原采样线束沿用怎么写进报价单](updates/2026-12-08-bms-replacement-harness-compatibility.md) — 把沿用原线、随厂配套和待确认三种结论写进报价，明确依据与确认人。
+**2026-12-08** · [BMS 备件采购的采样线束配套与报价确认](updates/2026-12-08-bms-replacement-harness-compatibility.md) — 把沿用原线、随厂配套和待确认三种结论写进报价，明确依据与确认人。
 
 **2026-12-07** · [民用无人机电池定制的负载记录与峰值电流时长](updates/2026-12-07-civil-uav-battery-load-profile.md) — 把持续电流、峰值时长和带载条件放进同一张询价表，配无人机电池实拍。
 
