@@ -21,7 +21,7 @@
 
 Tell us the vehicle type, target voltage and capacity, installation space, connector, quantity and destination. We compare an available configuration first and identify any BMS, enclosure or wiring work separately. This helps buyers assess the required scope and budget before requesting a quotation.
 
-**Email:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Two-%20or%20three-wheeler%20battery%20PACK%20enquiry&body=Product%20needed%3A%20two-%20or%20three-wheeler%20battery%20PACK%20%2F%20BMS%0AQuantity%20(if%20known)%3A%0ADestination%20country%20and%20city%3A%0AReply%20contact%3A%0ASource%3A%20GitHub%20two-wheeler%20product%20page) · **Phone:** +86 19921917746 · **WeChat:** dream_zhu_
+**Phone:** +86 19921917746 · **WeChat:** dream_zhu_
 
 ![Qiangfeng custom lithium battery PACK and BMS development enquiry guide beside an unchanged original product photograph](images/2026-10-27/qiangfeng-custom-battery-pack-en.jpg)
 
@@ -33,12 +33,11 @@ The visible nameplate belongs to the photographed pack, not to every product in 
 
 Qiangfeng offers BMS boards, firmware integration and complete PACK development for electric two-wheeler projects. We work with pack builders and equipment teams to match the board, protection functions, communication and assembly scope to the application and target cost.
 
-[**Email our product team — start a BMS enquiry**](mailto:zgf004494@yeah.net?subject=Two-wheeler%20BMS%20supplier%20enquiry&body=Application%20%2F%20vehicle%20type%3A%0AWhat%20we%20need%20help%20with%3A%0AQuantity%20(if%20known)%3A%0ACountry%20%2F%20city%3A%0AReply%20contact%3A%0A%0ASource%20page%3A%20https%3A%2F%2Fgithub.com%2Fzgf456654321%2Fqiangfeng-battery-bms-catalog%2Fblob%2Fmain%2Ftwo-wheeler-bms-enquiry.md)  
+[**Prepare a two-wheeler BMS or battery PACK enquiry**](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/battery-bms-rfq?source=two-wheeler)
 **Phone:** +86 19921917746 · **WeChat:** dream_zhu_
 
-The email link opens your email app with a short project brief. Add what you know, then send it yourself. You can also contact us by phone or WeChat.
+Use the checklist to organize the vehicle model, pack requirements, quantity and destination. Contact us by phone or WeChat with those details.
 
-Contact Qiangfeng directly by email at **zgf004494@yeah.net**, phone **+86 19921917746**, or WeChat **dream_zhu_**.
 Start with what you need help with, your country and a reply contact. If you have not chosen the voltage, current or interface yet, write **“selection needed”**.
 
 ## العربية / 阿拉伯语
@@ -49,7 +48,7 @@ Start with what you need help with, your country and a reply contact. If you hav
 
 للاستفسار، يرجى إرسال نوع المركبة والجهد والسعة المطلوبين ومساحة التركيب والموصل والكمية وبلد الوجهة. إذا لم تتوفر بعض المعلومات، يمكن طلب المساعدة في الاختيار. يُحدَّد السعر والترتيبات اللوجستية حسب المشروع والوجهة.
 
-**البريد الإلكتروني:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Two-wheeler%20battery%20BMS%20enquiry&body=Vehicle%3A%0AVoltage%20and%20capacity%3A%0AQuantity%3A%0ACountry%20and%20city%3A%0AContact%3A%0ASource%3A%20GitHub%20Arabic) · **الهاتف:** +86 19921917746 · **WeChat:** dream_zhu_
+**الهاتف:** +86 19921917746 · **WeChat:** dream_zhu_
 
 ## हिंदी / 印地语
 
@@ -59,7 +58,7 @@ Qiangfeng बैटरी PACK आपूर्ति, अपने विकस�
 
 पूछताछ में वाहन का प्रकार, अपेक्षित वोल्टेज और क्षमता, बैटरी लगाने की जगह, मात्रा और गंतव्य बताएँ। सभी जानकारी न हो तो चयन में सहायता माँग सकते हैं।
 
-**ईमेल:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Two%20wheeler%20battery%20BMS%20enquiry%20India&body=Vehicle%3A%0AVoltage%20and%20capacity%3A%0AQuantity%3A%0ACountry%20and%20city%3A%0AContact%3A%0ASource%3A%20GitHub%20Hindi) · **फ़ोन:** +86 19921917746 · **WeChat:** dream_zhu_
+**फ़ोन:** +86 19921917746 · **WeChat:** dream_zhu_
 
 ## اردو / 乌尔都语
 
@@ -69,7 +68,7 @@ Qiangfeng بیٹری پیک کی فراہمی، اپنے تیار کردہ BMS �
 
 استفسار میں گاڑی کی قسم، مطلوبہ وولٹیج اور صلاحیت، بیٹری کی جگہ، تعداد اور منزل بتائیں۔ اگر تمام معلومات موجود نہ ہوں تو انتخاب میں مدد مانگ سکتے ہیں۔
 
-**ای میل:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Two%20wheeler%20battery%20BMS%20enquiry%20Pakistan&body=Vehicle%3A%0AVoltage%20and%20capacity%3A%0AQuantity%3A%0ACountry%20and%20city%3A%0AContact%3A%0ASource%3A%20GitHub%20Urdu) · **فون:** +86 19921917746 · **WeChat:** dream_zhu_
+**فون:** +86 19921917746 · **WeChat:** dream_zhu_
 
 ## Français / 法语
 
@@ -77,7 +76,7 @@ Qiangfeng بیٹری پیک کی فراہمی، اپنے تیار کردہ BMS �
 
 Pour demander une proposition, indiquez le type de véhicule, la tension et la capacité souhaitées, les dimensions disponibles, le connecteur, la quantité et le pays de destination. Si vous ne connaissez pas encore tous les paramètres, demandez une aide au choix. Les spécifications, le prix et la livraison sont confirmés pour chaque commande.
 
-**E-mail :** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Demande%20batterie%20deux%20roues%20BMS&body=Type%20de%20vehicule%3A%0ATension%20et%20capacite%3A%0AQuantite%3A%0ADestination%3A%0AContact%3A%0ASource%3A%20GitHub%20deux%20roues%20francais) · **Téléphone :** +86 19921917746 · **WeChat :** dream_zhu_
+**Téléphone :** +86 19921917746 · **WeChat :** dream_zhu_
 
 ## Español / 西班牙语
 
@@ -87,7 +86,7 @@ Qiangfeng suministra baterías completas y desarrolla sistemas de gestión de ba
 
 Para solicitar información, indique el tipo de vehículo, voltaje y capacidad deseados, espacio disponible, conector, cantidad y país de destino. Si aún no conoce todos los datos, solicite ayuda para seleccionar la configuración. El precio y la entrega se confirman para cada pedido.
 
-**Correo:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Consulta%20bateria%20BMS%20Qiangfeng&body=Veh%C3%ADculo%20o%20aplicaci%C3%B3n%3A%0AVoltaje%20y%20capacidad%20%28si%20se%20conocen%29%3A%0ACantidad%3A%0APa%C3%ADs%20y%20ciudad%20de%20destino%3A%0AContacto%3A%0AOrigen%3A%20GitHub%20p%C3%A1gina%20en%20espa%C3%B1ol) · **Teléfono:** +86 19921917746 · **WeChat:** dream_zhu_
+**Teléfono:** +86 19921917746 · **WeChat:** dream_zhu_
 
 ## Bahasa Indonesia / 印度尼西亚语
 
@@ -97,7 +96,7 @@ Qiangfeng menyediakan paket baterai dan mengembangkan sistem manajemen baterai (
 
 Untuk bertanya, sampaikan jenis kendaraan, tegangan dan kapasitas yang diinginkan, ruang pemasangan, konektor, jumlah, serta negara tujuan. Jika belum mengetahui semua data, Anda dapat meminta bantuan pemilihan. Harga dan pengiriman dikonfirmasi untuk setiap pesanan.
 
-**Email:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Permintaan%20baterai%20BMS%20Qiangfeng&body=Jenis%20kendaraan%20atau%20aplikasi%3A%0ATegangan%20dan%20kapasitas%20%28jika%20diketahui%29%3A%0AJumlah%3A%0ANegara%20dan%20kota%20tujuan%3A%0AKontak%3A%0ASumber%3A%20halaman%20GitHub%20Bahasa%20Indonesia) · **Telepon:** +86 19921917746 · **WeChat:** dream_zhu_
+**Telepon:** +86 19921917746 · **WeChat:** dream_zhu_
 
 ## Русский / 俄语
 
@@ -105,7 +104,7 @@ Untuk bertanya, sampaikan jenis kendaraan, tegangan dan kapasitas yang diinginka
 
 Для запроса укажите тип транспорта, желаемое напряжение и ёмкость, доступное место, разъём, количество и страну назначения. Если часть параметров неизвестна, попросите помочь с подбором. Состав поставки, цена и доставка подтверждаются для конкретного заказа.
 
-**Электронная почта:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Electric%20vehicle%20battery%20BMS%20enquiry&body=Vehicle%3A%0AVoltage%20and%20capacity%3A%0AQuantity%3A%0ADestination%3A%0AContact%3A%0ASource%3A%20GitHub%20two-wheeler%20Russian) · **Телефон:** +86 19921917746 · **WeChat:** dream_zhu_
+**Телефон:** +86 19921917746 · **WeChat:** dream_zhu_
 
 ## Battery examples for replacement enquiries / 电池外观选型参考
 
@@ -162,13 +161,11 @@ Prices are available on request. We confirm model-specific specifications and co
 
 采购资料可参考[电摩可拆卸电池样件的取出与复装验收](updates/2026-12-09-two-wheeler-pack-service-access.md)和[电摩锂电池更换的三项能量回收兼容性检查](updates/2026-12-06-electric-motorcycle-battery-regeneration-compatibility.md)。
 
-[**邮件发送两轮车BMS / PACK需求**](mailto:zgf004494@yeah.net?subject=%E5%BC%BA%E9%A3%8E%E4%B8%A4%E8%BD%AE%E8%BD%A6%E9%94%82%E7%94%B5%E6%B1%A0%20%2F%20BMS%20%E9%A1%B9%E7%9B%AE%E8%AF%A2%E4%BB%B7&body=%E8%BD%A6%E5%9E%8B%E6%88%96%E7%94%A8%E9%80%94%EF%BC%9A%0D%0A%E9%9C%80%E6%B1%82%EF%BC%88%E6%9D%BF%E5%8D%A1%20%2F%20%E7%94%B5%E6%B1%A0%E6%95%B4%E5%8C%85%20%2F%20%E5%8D%8F%E5%8A%A9%E9%80%89%E5%9E%8B%EF%BC%89%EF%BC%9A%0D%0A%E5%B7%B2%E7%9F%A5%E9%93%AD%E7%89%8C%E5%8F%82%E6%95%B0%EF%BC%88%E9%80%89%E5%A1%AB%EF%BC%9B%E6%9C%AA%E7%A1%AE%E5%AE%9A%E5%8F%AF%E5%86%99%E5%BE%85%E9%80%89%E5%9E%8B%EF%BC%89%EF%BC%9A%0D%0A%E9%A2%84%E8%AE%A1%E6%95%B0%E9%87%8F%E5%8F%8A%E6%94%B6%E8%B4%A7%E5%9C%B0%EF%BC%9A%0D%0A%E5%9B%9E%E5%A4%8D%E6%96%B9%E5%BC%8F%EF%BC%88%E9%80%89%E5%A1%AB%EF%BC%89%EF%BC%9A%0D%0A%0D%0A%E6%9D%A5%E6%BA%90%E9%A1%B5%E9%9D%A2%EF%BC%9Ahttps%3A%2F%2Fgithub.com%2Fzgf456654321%2Fqiangfeng-battery-bms-catalog%2Fblob%2Fmain%2Ftwo-wheeler-bms-enquiry.md)  
+[**填写两轮车 BMS 或电池包需求**](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/battery-bms-rfq?source=two-wheeler)  
 电话：19921917746 · 微信：dream_zhu_
 
-也可直接联系：邮箱 **zgf004494@yeah.net**，电话 **19921917746**，微信 **dream_zhu_**。
 ## Direct company contact
 
-- **Business email:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net)
 - **Phone:** +86 19921917746
 - **WeChat:** dream_zhu_
 - **Company website:** https://www.qiangfengsh.com/
