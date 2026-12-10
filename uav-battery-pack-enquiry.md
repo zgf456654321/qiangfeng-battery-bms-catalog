@@ -7,7 +7,7 @@ Qiangfeng supports drone battery projects with 4S, 6S and 7S lithium battery PAC
 
 无人机项目可咨询 4S、6S、7S 锂电池整包、简易板方案及自研 BMS 配套。先根据机型和负载匹配已有方案，再评估电池、线束、接口和板卡的定制范围。
 
-**Request a drone battery quote / 无人机电池询价:** [Email zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Drone%20battery%20PACK%20enquiry) · **Tel:** +86 19921917746 · **WeChat:** dream_zhu_  
+**Tel:** +86 19921917746 · **WeChat:** dream_zhu_  
 Tell us your aircraft, 4S / 6S / 7S requirement, quantity and destination; specifications and shipping are confirmed for each project.  
 请提供机型、串数、数量和交付地；型号、报价和运输按项目确认。
 
@@ -41,7 +41,7 @@ Company-authorized supply-product photographs; backgrounds were removed with AI 
 
 للاستفسار، يرجى إرسال نوع الطائرة والتطبيق، والسعة المطلوبة، والتيار المستمر والذروة ومدتهما، والمساحة والوزن المتاحين، والموصلات والكمية وبلد الوجهة. إذا لم تعرف كل التفاصيل، يمكن طلب المساعدة في الاختيار. يُؤكد التكوين والسعر وترتيبات شحن البطارية حسب المشروع والوجهة.
 
-**البريد الإلكتروني:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Drone%20battery%20BMS%20enquiry&body=Aircraft%20and%20application%3A%0ASeries%20and%20capacity%3A%0AQuantity%3A%0ADestination%3A%0AContact%3A%0ASource%3A%20GitHub%20UAV%20Arabic) · **الهاتف:** +86 19921917746 · **WeChat:** dream_zhu_
+**الهاتف:** +86 19921917746 · **WeChat:** dream_zhu_
 
 ## Français / 法语
 
@@ -49,7 +49,7 @@ Company-authorized supply-product photographs; backgrounds were removed with AI 
 
 Pour une demande, indiquez le type de drone, la capacité souhaitée, les courants continu et de pointe, les dimensions disponibles, la quantité et le pays de destination. Si certains paramètres restent à définir, demandez une aide au choix. La configuration, le prix et le transport sont confirmés pour chaque projet.
 
-**E-mail :** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Demande%20batterie%20drone%20BMS&body=Type%20de%20drone%3A%0ATension%20et%20capacite%3A%0AQuantite%3A%0ADestination%3A%0AContact%3A%0ASource%3A%20GitHub%20drone%20francais) · **Téléphone :** +86 19921917746 · **WeChat :** dream_zhu_
+**Téléphone :** +86 19921917746 · **WeChat :** dream_zhu_
 
 ## Español / 西班牙语
 
@@ -57,7 +57,7 @@ Pour une demande, indiquez le type de drone, la capacité souhaitée, les couran
 
 Para solicitar información, indique el tipo de dron, la capacidad y la corriente necesarias, las dimensiones disponibles, la cantidad y el país de destino. Si no conoce todos los datos, puede consultarnos para seleccionar una opción.
 
-**Correo:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Consulta%20bateria%20para%20dron&body=Tipo%20de%20dron%3A%0ACapacidad%20y%20corriente%3A%0ACantidad%3A%0APais%20y%20ciudad%3A%0AContacto%3A%0AOrigen%3A%20GitHub%20dron) · **Teléfono:** +86 19921917746 · **WeChat:** dream_zhu_
+**Teléfono:** +86 19921917746 · **WeChat:** dream_zhu_
 
 ## Bahasa Indonesia / 印度尼西亚语
 
@@ -65,7 +65,7 @@ Para solicitar información, indique el tipo de dron, la capacidad y la corrient
 
 Untuk konsultasi, sampaikan jenis drone, kapasitas dan arus yang dibutuhkan, ruang pemasangan, jumlah dan negara tujuan. Jika belum mengetahui semua parameter, kami dapat membantu pemilihan konfigurasi.
 
-**Email:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Permintaan%20baterai%20drone&body=Jenis%20drone%3A%0AKapasitas%20dan%20arus%3A%0AJumlah%3A%0ANegara%20dan%20kota%3A%0AKontak%3A%0ASumber%3A%20GitHub%20drone) · **Telepon:** +86 19921917746 · **WeChat:** dream_zhu_
+**Telepon:** +86 19921917746 · **WeChat:** dream_zhu_
 
 ## हिंदी / 印地语
 
@@ -73,7 +73,7 @@ Untuk konsultasi, sampaikan jenis drone, kapasitas dan arus yang dibutuhkan, rua
 
 कृपया ड्रोन का उपयोग, आवश्यक क्षमता, निरंतर और अधिकतम करंट, बैटरी के लिए उपलब्ध जगह, मात्रा और गंतव्य बताएं। कुछ जानकारी उपलब्ध न हो तो चयन में सहायता मांगें। कीमत और विदेश में बैटरी भेजने की व्यवस्था प्रत्येक परियोजना के लिए अलग से जांची जाएगी।
 
-**ईमेल:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Drone%20battery%20enquiry) · **फोन:** +86 19921917746 · **WeChat:** dream_zhu_
+**फोन:** +86 19921917746 · **WeChat:** dream_zhu_
 
 ## اردو / 乌尔都语
 
@@ -81,7 +81,7 @@ Untuk konsultasi, sampaikan jenis drone, kapasitas dan arus yang dibutuhkan, rua
 
 براہ کرم ڈرون کا استعمال، مطلوبہ صلاحیت، مسلسل اور زیادہ سے زیادہ کرنٹ، بیٹری کے لیے دستیاب جگہ، تعداد اور منزل بتائیں۔ اگر کچھ معلومات موجود نہ ہوں تو انتخاب میں مدد مانگ سکتے ہیں۔ قیمت اور بیرون ملک بیٹری کی ترسیل ہر منصوبے کے لیے الگ سے تصدیق کی جائے گی۔
 
-**ای میل:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Drone%20battery%20enquiry) · **فون:** +86 19921917746 · **WeChat:** dream_zhu_
+**فون:** +86 19921917746 · **WeChat:** dream_zhu_
 
 ## Русский / 俄语
 
@@ -89,9 +89,9 @@ Untuk konsultasi, sampaikan jenis drone, kapasitas dan arus yang dibutuhkan, rua
 
 Для подбора укажите тип и назначение беспилотника, требуемые ёмкость и ток нагрузки, размеры и ограничение массы, количество и страну назначения. Если параметры пока неизвестны, попросите помочь с выбором. Комплектация, цена, сроки и возможность перевозки аккумуляторов подтверждаются отдельно.
 
-**Электронная почта:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Drone%20battery%20BMS%20enquiry&body=Aircraft%20type%3A%0ASeries%20and%20capacity%3A%0AQuantity%3A%0ADestination%3A%0AContact%3A%0ASource%3A%20GitHub%20UAV%20Russian) · **Телефон:** +86 19921917746 · **WeChat:** dream_zhu_
+**Телефон:** +86 19921917746 · **WeChat:** dream_zhu_
 
-## What to send us / 询价需要哪些信息
+## Project information for a quote / 无人机电池项目询价资料
 
 - Aircraft type and application / 机型及用途
 - Series count and target capacity / 串数及目标容量
@@ -100,13 +100,13 @@ Untuk konsultasi, sampaikan jenis drone, kapasitas dan arus yang dibutuhkan, rua
 - Connector, charging and BMS requirements / 接插件、充电及 BMS 需求
 - Quantity, destination and requested timing / 数量、目的地与计划时间
 
-Not sure of every parameter? Send what you have and say **“selection needed”**. Configuration, quotation, availability and delivery arrangements are confirmed for the selected project; overseas battery transport must be checked for the destination.
+Send the information you have and mark any parameters that still need selection. Configuration, quotation, availability and delivery arrangements are confirmed for the selected project; overseas battery transport must be checked for the destination.
 
 参数未定也可以先咨询。具体配置、报价、供货与交付按项目确认；海外电池运输按目的地核实。
 
 ## Contact / 联系方式
 
-- **Email / 邮箱:** [zgf004494@yeah.net](mailto:zgf004494@yeah.net?subject=Drone%20battery%20PACK%20enquiry&body=Aircraft%20and%20application%3A%0ASeries%20and%20capacity%3A%0ALoad%20current%20and%20duration%3A%0ASize%20and%20weight%3A%0AQuantity%3A%0ADestination%3A%0AReply%20contact%3A%0ASource%3A%20GitHub%20drone%20battery%20page)
+- [Prepare a UAV battery PACK enquiry / 填写无人机电池包采购需求](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/battery-bms-rfq?source=uav-pack)
 - **Phone / 电话:** +86 19921917746
 - **WeChat / 微信:** dream_zhu_
 - [Bilingual UAV battery supply card / 中英文供货卡](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/qiangfeng-uav-battery-supply-card.pdf)
