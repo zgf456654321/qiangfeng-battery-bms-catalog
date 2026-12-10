@@ -19,11 +19,11 @@ This catalogue links to existing product photographs and project information. It
 ## Find the right product / 快速找到产品
 
 - [Drone / UAV battery PACKs — 4S, 6S, 7S enquiries in English, 中文, العربية, Español, Bahasa Indonesia, हिंदी, اردو and Русский](uav-battery-pack-enquiry.md) · [无人机 4S / 6S / 7S 电池与 BMS 定制](https://www.qiangfengsh.com/drone-bms.html#uav-battery-options) · [6S BMS board set enquiry](https://www.tradewheel.com/p/6s-uav-battery-bms-board-set-3022626/)
-- [E-bike / e-scooter battery PACKs and BMS — photos and enquiry](two-wheeler-bms-enquiry.md) · [电摩及两轮车锂电池与 BMS 选型（中文）](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/two-wheeler-bms#cn)
+- [Electric motorcycle and other two-wheeler lithium battery packs and BMS — photos and enquiry](two-wheeler-bms-enquiry.md) · [电摩及两轮车锂电池与 BMS 选型（中文）](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/two-wheeler-bms#cn)
 - [High-voltage BMS — industrial and energy-storage projects / 高压BMS项目选型](https://www.qiangfengsh.com/custom-bms-shanghai.html#enquiry) · [High-voltage UAV BMS and PACK project brief / 高压无人机项目](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/high-voltage-uav-battery#project-request)
 - [Starlink Mini-compatible battery kits — 99 / 158 / 180 / 200 Wh](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/starlink-mini-battery)
 
-**Contact / 联系：** [电话 / Phone +86 19921917746](https://www.qiangfengsh.com/#contact) · WeChat **dream_zhu_** · [zgf004494@yeah.net](mailto:zgf004494@yeah.net)
+**联系强风 / Contact Qiangfeng** · [电话 / Phone +86 19921917746](tel:+8619921917746) · 微信 / WeChat **dream_zhu_** · [强风官网 / Company website](https://www.qiangfengsh.com/#contact)
 
 Choose a product, tell us the quantity and destination, and we will confirm the selected configuration, quotation and delivery arrangements. Battery kits are third-party compatible accessories.
 
@@ -59,11 +59,11 @@ Choose a product, tell us the quantity and destination, and we will confirm the 
 
 [**查看4S / 6S / 7S无人机电池配套与发送需求**](https://www.qiangfengsh.com/drone-bms.html#uav-battery-options)
 
-[**邮件咨询无人机电池需求 / Send a UAV battery project enquiry**](mailto:zgf004494@yeah.net?subject=UAV%20battery%20PACK%20enquiry%20%2F%20%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%94%B5%E6%B1%A0%E9%87%87%E8%B4%AD&body=Series%20count%20%2F%20%E4%B8%B2%E6%95%B0%20(4S%2F6S%2F7S)%3A%0ACapacity%20%2F%20%E5%AE%B9%E9%87%8F%3A%0ALoad%20and%20peak%20current%20%2F%20%E8%B4%9F%E8%BD%BD%E5%8F%8A%E5%B3%B0%E5%80%BC%E7%94%B5%E6%B5%81%3A%0AQuantity%20%2F%20%E6%95%B0%E9%87%8F%3A%0ADestination%20%2F%20%E4%BA%A4%E4%BB%98%E5%9C%B0%E5%8C%BA%3A%0AContact%20%2F%20%E8%81%94%E7%B3%BB%E6%96%B9%E5%BC%8F%3A)
+[**填写无人机电池整包需求 / Prepare a UAV battery PACK enquiry**](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/battery-bms-rfq?source=uav-pack)
 
-邮件入口预填无人机电池需求，请补充串数、数量、交付城市和联系方式；也可直接拨打电话或添加微信。具体配置、报价及交期另行确认。
+在需求清单中整理串数、数量、交付城市和联系方式，再通过电话或微信联系。具体配置、报价及交期按项目确认。
 
-The email link starts a UAV battery PACK enquiry. Add your series count, quantity, destination and contact details. You may also contact us by phone or WeChat. Configuration and delivery are confirmed before an order.
+Use the checklist to prepare the series count, quantity, destination and contact details, then contact us by phone or WeChat. Configuration, quotation and delivery are confirmed for each project.
 
 [**爱采购站内询价：4S / 6S / 7S无人机电池PACK定制**](https://b2b.baidu.com/land/6d32dd2a85d171b420784d4f5d595d8a) — 两款可供货外观图片、15秒实物展示与定制需求说明；价格面议，容量、电流、尺寸及交期按选定方案确认。此为询价商品，不是直接付款入口。
 
@@ -71,7 +71,7 @@ Aicaigou project-enquiry listing: UAV battery PACK customization with simplified
 
 请提供机型、所需容量、持续/峰值电流及持续时间、尺寸重量、数量和预算。具体电芯、C倍率、交期、报价及验证范围逐项确认。既有LYF6S20A照片是6S BMS板组参考，20A不代表全部无人机电池PACK的放电能力。
 
-**电话19921917746 · 微信dream_zhu_ · [zgf004494@yeah.net](mailto:zgf004494@yeah.net)**
+**电话 19921917746 · 微信 dream_zhu_**
 
 **UAV battery projects:** 4S / 6S / 7S custom PACK enquiries, simplified-board options and in-house BMS integration. We match the configuration to the aircraft, load and budget. Capacity, current, discharge rating, dimensions, delivery and validation are confirmed for the selected cells and assembly; prices on request.
 
