@@ -29,6 +29,8 @@ Choose a product, tell us the quantity and destination, and we will confirm the 
 
 ### 最新供货观察
 
+**2026-12-11** · [民用无人机电池 PACK 报价的供货清单与费用核对](updates/2026-12-11-civil-uav-pack-quote-comparison.md) — 对照整包、BMS、随件、样件和批量报价，附产品实拍与询价入口。
+
 **2026-12-09** · [电摩可拆卸电池样件的取出与复装验收](updates/2026-12-09-two-wheeler-pack-service-access.md) — 让采购、装车和售后在同一张样件记录上确认取放、维护点可达和复装。
 
 **2026-12-08** · [BMS 备件采购的采样线束配套与报价确认](updates/2026-12-08-bms-replacement-harness-compatibility.md) — 把沿用原线、随厂配套和待确认三种结论写进报价，明确依据与确认人。
