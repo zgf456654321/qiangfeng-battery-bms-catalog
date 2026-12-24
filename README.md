@@ -18,6 +18,9 @@ This catalogue links to existing product photographs and project information. It
 
 ## Find the right product / 快速找到产品
 
+- [High-voltage BMS for energy storage cabinets](high-voltage-bms-cabinets/) · [储能柜高压 BMS 主控与采集板](high-voltage-bms-cabinets/中文.md) · [BMS cao áp](high-voltage-bms-cabinets/Tieng-Viet.md)
+- [Civil drone 6S BMS board set](civil-drone-bms-6s/) · [民用无人机 LYF6S20A 板组](civil-drone-bms-6s/中文.md) · [BMS drone dân dụng](civil-drone-bms-6s/Tieng-Viet.md)
+
 - [Việt Nam · BMS 24S cho xưởng đóng pin xe điện và đại lý — so sánh cấu hình, tùy chỉnh và liên hệ báo giá](bms-24s-viet-nam/README.md)
 - [Việt Nam · BMS 4S cho ắc quy khởi động ô tô 12 V, natri-ion hoặc LiFePO₄](starter-bms-4s/README.md)
 - [U.S. pack builders · Fixed 24S BMS comparison](bms-24s-us/README.md) · [12 V automotive start-stop BMS project brief](starter-bms-4s/English.md)
