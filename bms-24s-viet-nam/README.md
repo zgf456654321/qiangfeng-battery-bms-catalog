@@ -6,6 +6,8 @@
 
 <img src="01-BMS-24S.jpg" width="520" alt="Mạch BMS 24S Qiangfeng và đầu nối dây đo điện áp">
 
+[Hình so sánh 24S1P và 24S3P](24s-groups.jpg) · [English](../bms-24s-us/README.md) · [BMS 4S cho ắc quy khởi động ô tô](../starter-bms-4s/README.md)
+
 ## Kiểm tra trước khi đổi mạch
 
 Chỉ dựa vào nhãn “72 V” thì chưa xác định được số nhóm cell nối tiếp. Hãy xem lại cấu hình thực tế của bộ pin. Dòng mạch này dành riêng cho **24S**. Nếu xưởng dùng một mẫu JK hỗ trợ nhiều cấu hình, hãy tách riêng các đơn hàng 24S để so sánh.

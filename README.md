@@ -19,6 +19,8 @@ This catalogue links to existing product photographs and project information. It
 ## Find the right product / 快速找到产品
 
 - [Việt Nam · BMS 24S cho xưởng đóng pin xe điện và đại lý — so sánh cấu hình, tùy chỉnh và liên hệ báo giá](bms-24s-viet-nam/README.md)
+- [Việt Nam · BMS 4S cho ắc quy khởi động ô tô 12 V, natri-ion hoặc LiFePO₄](starter-bms-4s/README.md)
+- [U.S. pack builders · Fixed 24S BMS comparison](bms-24s-us/README.md) · [12 V automotive start-stop BMS project brief](starter-bms-4s/English.md)
 - [Drone / UAV battery PACKs — 4S, 6S, 7S enquiries in English, 中文, العربية, Español, Bahasa Indonesia, हिंदी, اردو and Русский](uav-battery-pack-enquiry.md) · [无人机 4S / 6S / 7S 电池与 BMS 定制](https://www.qiangfengsh.com/drone-bms.html#uav-battery-options) · [6S BMS board set enquiry](https://www.tradewheel.com/p/6s-uav-battery-bms-board-set-3022626/)
 - [Electric motorcycle and other two-wheeler lithium battery packs and BMS — photos and enquiry](two-wheeler-bms-enquiry.md) · [电摩及两轮车锂电池与 BMS 选型（中文）](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/two-wheeler-bms#cn)
 - [High-voltage BMS — industrial and energy-storage projects / 高压BMS项目选型](https://www.qiangfengsh.com/custom-bms-shanghai.html#enquiry) · [High-voltage UAV BMS and PACK project brief / 高压无人机项目](https://qiangfeng-battery-bms.zgf004494.chatgpt.site/high-voltage-uav-battery#project-request)
